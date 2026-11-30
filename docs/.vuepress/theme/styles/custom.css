@@ -126,18 +126,132 @@
 }
 
 .vp-blog-post-item:has(h3 a[href="/vpn-recommend/"]) {
-  border-inline-start: 3px solid var(--site-recommend-border);
+  border-inline-start: 3px solid var(--site-guide-border);
   border-radius: 10px;
-  background: var(--site-recommend-soft);
+  background: var(--site-guide-soft);
 }
 
 .vp-blog-post-item h3 a[href="/vpn-recommend/"] {
-  color: var(--site-recommend);
+  color: var(--site-guide);
+}
+
+.vp-blog-post-item:has(h3 a[href="/airport/jichangpk/"]) {
+  border-inline-start: 3px solid var(--site-tool-border);
+  border-radius: 10px;
+  background: var(--site-tool-soft);
+}
+
+.vp-blog-post-item:has(h3 a[href="/scamvpn/paolujichang/"]) {
+  border-inline-start: 3px solid var(--site-secondary-border);
+  border-radius: 10px;
+  background: var(--site-secondary-soft);
 }
 
 .airport-recommend-page .vp-doc-title,
 .airport-recommend-page .vp-doc h1 {
-  color: var(--site-recommend);
+  color: var(--site-guide);
+}
+
+.airport-node-test-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 20px 0;
+  padding: 22px;
+  border: 1px solid var(--vp-c-divider, #e1e5eb);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+}
+
+.airport-node-test-card > p {
+  margin: 0;
+}
+
+.airport-node-test-card__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.airport-node-test-card__content p {
+  margin: 6px 0;
+}
+
+.vp-doc a.airport-node-test-card__button {
+  flex-shrink: 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--site-guide);
+  color: var(--vp-c-bg);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.vp-doc a.airport-node-test-card__button:hover {
+  background: var(--vp-c-brand-2);
+}
+
+@media (max-width: 640px) {
+  .airport-node-test-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+.airport-notice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+/* Ranking accents: podium badges, followed by a quiet blue fade. */
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(-n + 10) {
+  --rank-rgb: 65, 126, 210;
+  background: linear-gradient(100deg, rgba(var(--rank-rgb), var(--rank-tint)), rgba(var(--rank-rgb), calc(var(--rank-tint) * 0.3)));
+}
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(1) { --rank-rgb: 202, 158, 62; --rank-tint: .19; --badge-ink: #85601b; --badge-bg: #f5e5bc; --badge-border: #ddc58c; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(2) { --rank-rgb: 120, 145, 175; --rank-tint: .17; --badge-ink: #506881; --badge-bg: #e2eaf2; --badge-border: #b9cadb; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(3) { --rank-rgb: 184, 137, 99; --rank-tint: .15; --badge-ink: #8a6040; --badge-bg: #f0e1d4; --badge-border: #d8baa1; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(4) { --rank-tint: .10; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(5) { --rank-tint: .085; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(6) { --rank-tint: .07; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(7) { --rank-tint: .055; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(8) { --rank-tint: .04; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(9) { --rank-tint: .028; }
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(10) { --rank-tint: .016; }
+.airport-rank-medal {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 36px;
+  border: 1px solid var(--badge-border);
+  border-radius: 9px;
+  background: var(--badge-bg);
+  color: var(--badge-ink);
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 3px rgba(30, 40, 60, .05);
+}
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(-n + 3) td:nth-child(2) a {
+  font-weight: 650;
+}
+.vp-doc table:has(.airport-rank-medal) tbody tr:nth-child(n + 4):nth-child(-n + 10) td:first-child {
+  color: var(--site-guide);
+  font-weight: 600;
+}
+
+.airport-notice-grid > .hint-container {
+  min-width: 0;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .airport-notice-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .youyou-hot-ranking[data-category="airports"] {
@@ -650,4 +764,36 @@ html.translated-rtl {
     justify-content: center;
     width: 100%;
   }
+}
+
+.airport-reading-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  margin: 28px 0 16px;
+  padding: 24px;
+  border: 1px solid var(--site-guide-border);
+  border-radius: 16px;
+  background: linear-gradient(120deg, var(--site-guide-soft), var(--vp-c-bg));
+}
+.airport-reading-nav__eyebrow { display: block; margin-bottom: 7px; color: var(--site-guide); font-size: 12px; letter-spacing: .08em; }
+.airport-reading-nav strong { font-size: 19px; }
+.vp-doc .airport-reading-nav p { margin: 8px 0 0; color: var(--vp-c-text-2); font-size: 14px; line-height: 1.8; }
+.airport-reading-nav__links { display: grid; gap: 10px; }
+.vp-doc .airport-reading-nav__links a { display: flex; justify-content: space-between; gap: 20px; padding: 10px 16px; border: 1px solid var(--site-guide-border); border-radius: 9px; background: var(--vp-c-bg); font-size: 14px; text-decoration: none; }
+.vp-doc .airport-reading-nav__links a:first-child { background: var(--vp-c-brand-1); color: var(--vp-c-bg); border-color: transparent; }
+.airport-guide-panel { margin: 0 0 28px; padding: 0 20px; border: 1px solid var(--vp-c-divider); border-radius: 14px; background: var(--vp-c-bg-soft); }
+.airport-guide-panel > summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; cursor: pointer; list-style: none; }
+.airport-guide-panel > summary::-webkit-details-marker { display: none; }
+.airport-guide-panel summary small { display: block; margin-top: 5px; color: var(--vp-c-text-2); font-size: 13px; }
+.airport-guide-panel__toggle { flex-shrink: 0; color: var(--site-guide); font-size: 13px; }
+.airport-guide-panel__toggle::after { content: ' ＋'; }
+.airport-guide-panel[open] .airport-guide-panel__toggle::after { content: ' −'; }
+.airport-guide-panel[open] > summary { border-bottom: 1px solid var(--vp-c-divider); }
+.airport-guide-panel > :not(summary) { font-size: 14px; }
+@media (max-width: 640px) {
+  .airport-reading-nav { grid-template-columns: 1fr; padding: 20px; gap: 18px; }
+  .airport-reading-nav__links { grid-template-columns: 1fr 1fr; }
+  .vp-doc .airport-reading-nav__links a { padding: 10px; gap: 6px; font-size: 13px; }
 }

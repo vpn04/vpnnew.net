@@ -51,9 +51,9 @@ head:
 
 :::
 
-[灯塔Cloud](https://test.718node.com/register?code=ExbmL3T6)作为业界==知名的老牌机场==服务商，凭借其稳定性与专业的技术支持，在用户群体中建立了较好的口碑。服务团队专注于提供稳定、高速的网络连接体验。
+[灯塔Cloud](https://www.dengta.cloud/register?code=ExbmL3T6)作为业界==知名的老牌机场==服务商，凭借其稳定性与专业的技术支持，在用户群体中建立了较好的口碑。服务团队专注于提供稳定、高速的网络连接体验。
 
-📲灯塔Cloud机场官网地址：[官网](https://test.718node.com/register?code=ExbmL3T6)
+📲灯塔Cloud机场官网地址：[官网](https://www.dengta.cloud/register?code=ExbmL3T6)
 <!-- more -->
 > 11.6元起100G/月，稳定畅连ChatGPT，独享IEPL专线的优质翻墙服务
 
@@ -63,7 +63,7 @@ head:
 
 | 项目 | 详细信息 |
 |------|----------|
-| 🌐 **官方网站** | [官网](https://test.718node.com/register?code=ExbmL3T6) |
+| 🌐 **官方网站** | [官网](https://www.dengta.cloud/register?code=ExbmL3T6) |
 | 🎁 **新用户福利** | 邀请码 `ExbmL3T6`；优惠码 `off85`（以结算页为准） |
 | 💰 **入门价格** | 7.50元/月（年付含50G/月流量）|
 | 💳 **充值方式** | 支付宝、微信支付 |
@@ -74,12 +74,12 @@ head:
 
 | 🧮套餐等级 | 📛套餐名称 | 📑适用人群 | 🔁设备限制 | 💰费用 | 📶流量 | 🛍️购买链接 |
 |---------|----------|----------|----------|------|------|----------|
-| 入门级 | 轻量级套餐（包年） | 轻度用户 | 不限制设备 | ¥7.50/月（年付） | 50GB/月 | [购买链接](https://test.718node.com/register?code=ExbmL3T6) |
-| 标准级 | 标准版（六个月） | 日常使用 | 不限制设备 | ¥11.60/月 | 100GB/月 | [购买链接](https://test.718node.com/register?code=ExbmL3T6) |
-| 专业级 | 个人套餐（三个月） | 日常使用 | 不限制设备 | ¥29.60/月 | 600GB/月 | [购买链接](https://test.718node.com/register?code=ExbmL3T6) |
-| 专业级 | 个人套餐（六个月） | 重度用户 | 不限制设备 | ¥25.50/月 | 600GB/月 | [购买链接](https://test.718node.com/register?code=ExbmL3T6) |
-| 企业级 | 个人套餐（年） | 重度用户 | 不限制设备 | ¥23.20/月 | 600GB/月 | [购买链接](https://test.718node.com/register?code=ExbmL3T6) |
-| 不限时 | 1TB流量不限时 （用完为止） | 深重度用户 | 不限制设备 | 一次性 | 1TB | [购买链接](https://test.718node.com/register?code=ExbmL3T6) |
+| 入门级 | 轻量级套餐（包年） | 轻度用户 | 不限制设备 | ¥7.50/月（年付） | 50GB/月 | [购买链接](https://www.dengta.cloud/register?code=ExbmL3T6) |
+| 标准级 | 标准版（六个月） | 日常使用 | 不限制设备 | ¥11.60/月 | 100GB/月 | [购买链接](https://www.dengta.cloud/register?code=ExbmL3T6) |
+| 专业级 | 个人套餐（三个月） | 日常使用 | 不限制设备 | ¥29.60/月 | 600GB/月 | [购买链接](https://www.dengta.cloud/register?code=ExbmL3T6) |
+| 专业级 | 个人套餐（六个月） | 重度用户 | 不限制设备 | ¥25.50/月 | 600GB/月 | [购买链接](https://www.dengta.cloud/register?code=ExbmL3T6) |
+| 企业级 | 个人套餐（年） | 重度用户 | 不限制设备 | ¥23.20/月 | 600GB/月 | [购买链接](https://www.dengta.cloud/register?code=ExbmL3T6) |
+| 不限时 | 1TB流量不限时 （用完为止） | 深重度用户 | 不限制设备 | 一次性 | 1TB | [购买链接](https://www.dengta.cloud/register?code=ExbmL3T6) |
 ---
 
 ## ✨ 核心优势详解
@@ -184,7 +184,7 @@ head:
 
 ## 📝 总结评价
 
-**[灯塔Cloud](https://test.718node.com/register?code=ExbmL3T6)** 已于2026年8月27日恢复运营，官网、购买入口、邀请码和套餐信息现已重新上线。作为一家运营多年的网络加速服务商，其套餐覆盖轻量、标准、大流量及不限时需求。
+**[灯塔Cloud](https://www.dengta.cloud/register?code=ExbmL3T6)** 已于2026年8月27日恢复运营，官网、购买入口、邀请码和套餐信息现已重新上线。作为一家运营多年的网络加速服务商，其套餐覆盖轻量、标准、大流量及不限时需求。
 
 **核心特点**：
 1. ✅ 老牌服务商，现已恢复运营
@@ -193,10 +193,10 @@ head:
 4. ✅ 套餐覆盖轻量用户与大流量用户
 5. ✅ 支持通过官方入口注册和购买
 
-> **立即体验**：访问 [官网](https://test.718node.com/register?code=ExbmL3T6)，邀请码 **ExbmL3T6**。购买前请以官网实时套餐和结算信息为准。
+> **立即体验**：访问 [官网](https://www.dengta.cloud/register?code=ExbmL3T6)，邀请码 **ExbmL3T6**。购买前请以官网实时套餐和结算信息为准。
 
-## 👉新用户邀请码 **[ExbmL3T6](https://test.718node.com/register?code=ExbmL3T6)**
-## [👉前往灯塔Cloud官网](https://test.718node.com/register?code=ExbmL3T6)
+## 👉新用户邀请码 **[ExbmL3T6](https://www.dengta.cloud/register?code=ExbmL3T6)**
+## [👉前往灯塔Cloud官网](https://www.dengta.cloud/register?code=ExbmL3T6)
 
 ## 📢机场推荐汇总： 👉[2026年翻墙机场推荐评测 稳定便宜VPN机场排行榜（高性价比科学上网工具长期更新）](/vpn-recommend/)  
 

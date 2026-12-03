@@ -208,7 +208,7 @@ export const airportDirectory: AirportPlan[] = [
     "priceDisplay": "¥7.50/月（年付）",
     "dataDescription": "50GB/月",
     "priceDescription": "10元/100G每月",
-    "officialUrl": "https://test.718node.com/register?code=ExbmL3T6",
+    "officialUrl": "https://www.dengta.cloud/register?code=ExbmL3T6",
     "riskPath": "/scamvpn/dengtacloud-warning-2026/",
     "riskLabel": "预警解除",
     "riskTone": "info"

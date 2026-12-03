@@ -85,6 +85,7 @@ tags:
 - [ChatGPT 无法使用怎么办](/article/ChatGPTwufashiyong/)
 - [如何使用 ChatGPT 新手指南](/article/ChatGPTzhinan/)
 - [Telegram 全平台注册与使用指南](/article/Telegramquanpingtaizhinan/)
+- [Telegram 快搜使用教程：查找频道和群组](/article/telegram-kuaisou-search-guide/)
 - [TikTok 在中国怎么用](/article/tiktok-in-china-ultimate-guide-2026/)
 
 更多内容可以从 [博客分类](/blog/categories/)、[标签页](/blog/tags/) 和 [文章归档](/blog/archives/) 继续浏览。

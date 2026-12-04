@@ -350,7 +350,7 @@ export const airportDirectory: AirportPlan[] = [
     "priceDisplay": "¥18.00/每月",
     "dataDescription": "150GB/月",
     "priceDescription": "7.41元/60G每月",
-    "officialUrl": "http://huanyuyunbest.com/#/register?code=DDqrqn8T"
+    "officialUrl": "https://hyy.52kok.cn/#/register?code=DDqrqn8T"
   },
   {
     "id": "directory-147e26f6d988",

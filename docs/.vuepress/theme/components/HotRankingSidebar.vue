@@ -49,7 +49,6 @@ let targetObserver: MutationObserver | undefined
 let targetTimer: number | undefined
 
 const publicCountThreshold = 10000
-const displayLimit = 15
 
 const getAnalyticsEndpoint = (): string => {
   const configuredEndpoint = import.meta.env.VITE_ANALYTICS_ENDPOINT as string | undefined
@@ -72,7 +71,7 @@ const isBlogPage = computed(() => route.path === '/blog/' || route.path.startsWi
 
 const normalizePath = (path: string): string => path.replace(/\/?$/, '/')
 
-const dedupeCuratedItems = (items: CuratedRankingItem[]): CuratedRankingItem[] => {
+const dedupeCuratedItems = (items: CuratedRankingItem[], limit: number): CuratedRankingItem[] => {
   const seen = new Set<string>()
   const result: CuratedRankingItem[] = []
 
@@ -88,30 +87,36 @@ const dedupeCuratedItems = (items: CuratedRankingItem[]): CuratedRankingItem[] =
     })
   }
 
-  return result.slice(0, displayLimit)
+  return result.slice(0, limit)
 }
 
 const blogPostMap = new Map(
   (blogPostData as BlogPostMeta[]).map(post => [normalizePath(post.path), post]),
 )
 
+// Follow the top 20 of the ranking table in /vpn-recommend/.
 const curatedAirportPages = dedupeCuratedItems([
   { path: '/article/XXYUN/', title: 'XXYUN 机场' },
   { path: '/article/wangjikuaiche/', title: '网际快车机场' },
-  { path: '/article/flybit/', title: 'flybit 机场' },
   { path: '/vpn/dengta-accelerator-review-2026/', title: '灯塔加速器机场' },
+  { path: '/article/flybit/', title: 'flybit 机场' },
   { path: '/blog/runway/', title: '拼好连机场' },
-  { path: '/vpn/lvpn-review-2026/', title: '边界云机场' },
-  { path: '/vpn/yunjiexian-review-2026/', title: '云界线机场', icon: '🛩' },
-  { path: '/vpn/yuzhouyun-review-2026/', title: '宇宙云机场' },
+  { path: '/vpn/shandianshu-airport-review-2026/', title: '闪电鼠机场' },
+  { path: '/vpn/dalaoyun-airport-review-2026/', title: '大佬云机场' },
+  { path: '/vpn/baoyun-airport-review-2026/', title: '宝云机场' },
   { path: '/vpn/jiuyun-airport-review-2026/', title: '九云机场' },
-  { path: '/article/uuone/', title: 'uuone 机场' },
-  { path: '/article/kexinyun-review-2026/', title: '可信云机场' },
+  { path: '/vpn/lvpn-review-2026/', title: '边界云机场' },
+  { path: '/vpn/shenxing-accelerator-review-2026/', title: '神行加速机场' },
+  { path: '/vpn/yunjiexian-review-2026/', title: '云界线机场', icon: '🛩' },
+  { path: '/article/ccyz/', title: 'ccyz 机场' },
+  { path: '/vpn/yinxingren-review-2026/', title: '隐形人机场' },
   { path: '/article/edge-x-review-2026/', title: 'Edge-X 机场' },
-  { path: '/article/edgenova-review-2026/', title: 'Edgenova 机场' },
-  { path: '/article/speedworld-review-2026/', title: '速界机场' },
-  { path: '/vpn/yuntu-airport-review-2026/', title: '云图机场' },
-])
+  { path: '/vpn/yiyun-airport-review-2026/', title: '逸云机场' },
+  { path: '/vpn/xinghua-cloud-review-2026/', title: '杏花云机场' },
+  { path: '/article/uuone/', title: 'uuone 机场' },
+  { path: '/vpn/wuyoulianjie-review-2026/', title: '无忧链接机场' },
+  { path: '/scamvpn/yinyunyujing/', title: '⚠️ 隐云机场风险通告' },
+], 20)
 
 const airportPathSet = new Set(curatedAirportPages.map(item => item.path))
 
@@ -131,7 +136,7 @@ const curatedTutorialPages = dedupeCuratedItems([
   { path: '/article/aigongjujiejue/', title: 'AI工具被封解决方案' },
   { path: '/article/ChatGPTwufashiyong/', title: 'ChatGPT 无法使用解决方法' },
   { path: '/article/ChatGPTzhinan/', title: 'ChatGPT 新手入门指南' },
-]).filter(item => !airportPathSet.has(item.path))
+], 15).filter(item => !airportPathSet.has(item.path))
 
 const rankingPaths = Array.from(new Set([
   ...curatedAirportPages.map(item => item.path),

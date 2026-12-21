@@ -79,6 +79,8 @@ tags:
 
 ## AI、Telegram 与海外服务
 
+- [Codex 安装教程：Windows、Mac、Linux 和 VS Code](/article/codex-install-guide/)
+- [Codex 多模型部署：OpenAI、Claude、Gemini、DeepSeek 和 Qwen](/article/codex-model-provider-setup/)
 - [2026年AI搜索与AI Agent工具稳定访问教程](/article/ai-search-agent-access-guide-2026/)
 - [AI 工具访问指南：Claude / Gemini / ChatGPT](/article/ai-tools-access-guide-2026/)
 - [2026年AI工具打不开怎么办](/article/ai-tools-network-guide-2026/)

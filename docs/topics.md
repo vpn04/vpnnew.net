@@ -79,6 +79,7 @@ tags:
 
 ## AI、Telegram 与海外服务
 
+- [Codex 账号注册与充值教程：免费登录、Plus 订阅、礼品卡和 API 充值](/article/codex-signup-billing/)
 - [Codex 安装教程：Windows、Mac、Linux 和 VS Code](/article/codex-install-guide/)
 - [Codex 多模型部署：OpenAI、Claude、Gemini、DeepSeek 和 Qwen](/article/codex-model-provider-setup/)
 - [2026年AI搜索与AI Agent工具稳定访问教程](/article/ai-search-agent-access-guide-2026/)

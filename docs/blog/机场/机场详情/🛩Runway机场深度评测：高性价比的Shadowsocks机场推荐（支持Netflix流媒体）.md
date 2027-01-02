@@ -1,25 +1,15 @@
 ---
-title: 🛩拼好连机场深度评测：高性价比的Shadowsocks机场推荐（支持Netflix流媒体）
+title: 拼好连机场历史评测（疑似跑路）｜Runway 套餐、节点与测速存档
 createTime: 2026/06/30 18:42:51
-updateTime: 2026/06/30 18:42:51
+updateTime: 2027/01/02 10:35:00
 permalink: /blog/runway/
-description: 拼好连机场怎么样？深度评测拼好连机场核心卖点：免费试用、三网5G网络优化、稳定高速、流媒体解锁、轻量级高性价比。本文解析拼好连机场优缺点、是否值得购买及适用用户对象，是2026年推荐选择。
-keywords: 拼好连机场,拼好连机场评测,拼好连机场怎么样,拼好连VPN,拼好连机场套餐,Shadowsocks机场,Netflix解锁机场,YouTube解锁机场,便宜机场推荐,三网5G优化,免费试用VPN,2026机场推荐
+description: 拼好连机场疑似跑路，TG 联系未果，尚未确认停运。本站暂停推荐与购买入口，保留原 Runway 套餐价格、节点信息和历史截图供老用户核对。
+keywords: 拼好连机场,拼好连疑似跑路,Runway机场,拼好连机场历史评测
 tags:
-  - 机场推荐
-  - 科学上网
   - 拼好连机场
-  - 便宜机场
-  - Shadowsocks机场
-  - Netflix解锁
-  - 拼好连
   - 机场评测
-  - 翻墙
-  - VPN
-  - 翻墙机场
-  - 翻墙推荐
-  - 高性价比VPN
-
+  - 历史记录
+  - Shadowsocks
 head:
   - - script
     - type: application/ld+json
@@ -34,97 +24,18 @@ head:
         ]
       }
 
-  - - script
-    - type: application/ld+json
-    - |
-      {
-        "@context":"https://schema.org",
-        "@type":"Product",
-        "name":"Runway机场",
-        "description":"高性价比Shadowsocks机场，9.9元100G起，支持Netflix流媒体解锁。",
-        "brand":{"@type":"Brand","name":"Runway"},
-        "aggregateRating":{
-          "@type":"AggregateRating",
-          "ratingValue":"4.6",
-          "reviewCount":"128"
-        }
-      }
-
-  - - script
-    - type: application/ld+json
-    - |
-      {
-        "@context":"https://schema.org",
-        "@type":"Review",
-        "itemReviewed":{"@type":"Product","name":"Runway机场"},
-        "reviewRating":{"@type":"Rating","ratingValue":"4.5","bestRating":"5"},
-        "author":{"@type":"Person","name":"VPN评测指南"}
-      }
-
-  - - script
-    - type: application/ld+json
-    - |
-      {
-        "@context":"https://schema.org",
-        "@type":"HowTo",
-        "name":"Runway机场使用教程",
-        "step":[
-          {"@type":"HowToStep","text":"访问Runway机场官网注册账号"},
-          {"@type":"HowToStep","text":"选择套餐并完成支付"},
-          {"@type":"HowToStep","text":"获取订阅链接"},
-          {"@type":"HowToStep","text":"导入Clash或Shadowrocket"},
-          {"@type":"HowToStep","text":"连接节点即可使用"}
-        ]
-      }
-
-  - - script
-    - type: application/ld+json
-    - |
-      {
-        "@context":"https://schema.org",
-        "@type":"FAQPage",
-        "mainEntity":[
-          {
-            "@type":"Question",
-            "name":"Runway机场怎么样？",
-            "acceptedAnswer":{
-              "@type":"Answer",
-              "text":"Runway机场是一家高性价比Shadowsocks机场，最低9.9元100GB流量，并支持Netflix流媒体解锁。"
-            }
-          },
-          {
-            "@type":"Question",
-            "name":"Runway机场最便宜多少钱？",
-            "acceptedAnswer":{
-              "@type":"Answer",
-              "text":"Runway机场最低套餐为9.9元100GB流量。"
-            }
-          },
-          {
-            "@type":"Question",
-            "name":"Runway机场支持哪些客户端？",
-            "acceptedAnswer":{
-              "@type":"Answer",
-              "text":"Runway机场支持Clash、Shadowrocket、Stash、v2rayN和Clash Verge等客户端。"
-            }
-          },
-          {
-            "@type":"Question",
-            "name":"Runway机场可以看Netflix吗？",
-            "acceptedAnswer":{
-              "@type":"Answer",
-              "text":"Runway机场支持Netflix、YouTube等流媒体平台。"
-            }
-          }
-        ]
-      }
 ---
 
-拼好连机场 9.9 元 100G 起，支持 Shadowsocks 协议、Netflix 和 YouTube 流媒体解锁，是目前关注度比较高的一类 高性价比机场推荐。如果你正在寻找一款价格低、入门门槛不高、适合新手测试的 Shadowsocks 机场，那么拼好连机场值得纳入对比列表。
+::: caution ⚠️ 拼好连机场疑似跑路 · 2027 年 1 月 2 日
 
-拼好连机场主打的是轻量化、高可用、便于上手的使用体验，适合日常浏览、视频观看、社交媒体访问和基础办公场景。本文将从 套餐价格、节点线路、速度表现、客户端支持、购买流程、适合人群、优缺点 等多个维度，做一次更完整的深度评测。。==本人一直自用的机场,闭眼入！==
+一直没能通过 Telegram（TG）联系上拼好连，暂时无法核实售后情况。目前尚未确认停运。本站已暂停推荐，建议先别充值或续费。
 
-📲 官网地址 ： 👉 [官网](https://www.runwayhz.com/#/register?code=6uVJY4zh)
+[查看最新情况和老用户处理办法](/scamvpn/pinhaolian-warning/) · [查看机场风险名单](/scamvpn/paolujichang/)
+
+:::
+
+以下为 2026 年的历史评测，保留当时的套餐、截图和使用记录供老用户核对。原有购买建议已撤回。
+
 <!-- more -->
 ---
 
@@ -137,7 +48,7 @@ head:
 3 💻拼好连机场节点  
 4 📲拼好连机场速度  
 5 📩支持客户端  
-6 📖购买与使用教程
+6 📖原订阅记录核对
 7 💡常见问题  
 
 ---
@@ -146,8 +57,7 @@ head:
 
 | 项目 | 详细信息 |
 |------|----------|
-| 🌐 **官方网站** | [官网](https://www.runwayhz.com/#/register?code=6uVJY4zh) |
-| 🎁 **新用户福利** | [👉一天免费6GB体验领取](https://www.runwayhz.com/#/register?code=6uVJY4zh) |
+| ⚠️ **当前状态** | [疑似跑路，暂停推荐](/scamvpn/pinhaolian-warning/) |
 | 💰 **入门价格** | 9.9元/月（100G/月流量）|
 | 💳 **充值方式** | 支付宝、微信支付 |
 | 🌍 **设备限制** | 不限客户端连接数量 |
@@ -161,13 +71,13 @@ head:
 
 ## 📈套餐详情
 
-| 🧮套餐等级 | 📛套餐名称 | 📑适用人群 | 🔁网速限制 | 💰费用 |🔁可选周期 | 📶流量 | 🛍️购买链接 |
+| 🧮套餐等级 | 📛套餐名称 | 📑适用人群 | 🔁网速限制 | 💰费用 |🔁可选周期 | 📶流量 | 当前入口 |
 |---------|----------|----------|----------|------|------|------|----------|
-| 标准级 | 天天尝鲜拼 | 轻度用户 | 200Mbps | ¥9.90/月 |月付、季付、半年、一年| 100GB/月 | [购买链接](https://www.runwayhz.com/#/register?code=6uVJY4zh) |
-| 专业级 | 万人好评拼 | 日常使用 | 400Mbps | ¥19.90/月 |月付、季付、半年、一年| 200GB/月 | [购买链接](https://www.runwayhz.com/#/register?code=6uVJY4zh) |
-| 至尊级 | 至尊金牌拼 | 重度用户 | 不限速 | ¥50.00/月 |月付、季付、半年、一年| 600GB/月 | [购买链接](https://www.runwayhz.com/#/register?code=6uVJY4zh) |
-| 尊享级 | 跨境全球拼 | 老鸟重度用户 | 不限速 | ¥79.00/月 |月付、季付、半年、一年| 1TB/月 | [购买链接](https://www.runwayhz.com/#/register?code=6uVJY4zh) |
-| 不限时 | 随心充能包 | 灵活用户 | 不限速 | ¥45.00 |一次性| 150GB | [购买链接](https://www.runwayhz.com/#/register?code=6uVJY4zh) |
+| 标准级 | 天天尝鲜拼 | 轻度用户 | 200Mbps | ¥9.90/月 |月付、季付、半年、一年| 100GB/月 | 已暂停 |
+| 专业级 | 万人好评拼 | 日常使用 | 400Mbps | ¥19.90/月 |月付、季付、半年、一年| 200GB/月 | 已暂停 |
+| 至尊级 | 至尊金牌拼 | 重度用户 | 不限速 | ¥50.00/月 |月付、季付、半年、一年| 600GB/月 | 已暂停 |
+| 尊享级 | 跨境全球拼 | 老鸟重度用户 | 不限速 | ¥79.00/月 |月付、季付、半年、一年| 1TB/月 | 已暂停 |
+| 不限时 | 随心充能包 | 灵活用户 | 不限速 | ¥45.00 |一次性| 150GB | 已暂停 |
 ---
 
 ## 📌 优惠政策：
@@ -175,9 +85,7 @@ head:
 - 经济舱年付相对折扣约 18%，约省 ¥20.80。
 - 商务舱年付相对折扣约 16%，约省 ¥38.80。
 - 头等舱年付相对折扣约 17%，约省 ¥100.00。
-- 三档套餐均建议季付起购，实际以官网结算页为准。
-
-从价格结构来看，拼好连机场更适合 预算敏感型用户 和 尝试型用户。如果你是第一次购买机场，或者只是偶尔需要访问海外网站、看视频、测试节点稳定性，那么 9.9 元入门套餐的试错成本比较低。
+- 以上优惠为原评测记录，本站已停止展示领取和购买入口。
 
 
 
@@ -241,35 +149,9 @@ head:
 - macOS：Clash Verge、Stash
 - Android：Clash 系客户端
 
-## 📖购买教程
-### 第一步：访问官网
+## 📖原订阅记录核对
 
-打开拼好连机场官网：
-
-[官网](https://www.runwayhz.com/#/register?code=6uVJY4zh)
-
-### 第二步：注册账号
-
-根据页面提示完成注册，建议使用常用邮箱或可正常接收验证码的方式注册，方便后续找回与通知接收。
-
-### 第三步：选择套餐
-
-根据自己的流量消耗与使用习惯选择套餐：
-
-- 轻度用户：9.9 元 100G 起
-- 日常用户：19.9 元 200G
-- 重度用户：50 元以上高流量套餐
-
-### 第四步：完成支付
-
-支持支付宝、微信支付，适合国内用户快速下单。
-
-### 第五步：导入订阅
-
-购买后获取订阅链接，复制到 Clash、Shadowrocket、Stash、v2rayN 或 Clash Verge 中即可使用。
-
-### 第六步：开始测速和切换节点
-
+先核对订单中的套餐名称、付款日期、重置时间和有效期。若还保留着旧配置，先别删除，也别把订阅地址交给私聊中自称客服的人。
 导入成功后，建议先测试以下内容：
 
 - 节点延迟
@@ -291,9 +173,9 @@ head:
 对于极限速度需求用户，可能需要更高档套餐
 测试表现仍会受本地网络环境影响
 
-综合来看，拼好连机场属于典型的 高性价比便宜机场推荐，更适合“先试用、后决定”的用户，而不是一开始就追求满配的重度玩家。
+以上使用体验记录于原评测期间，无法代表当前服务状态。
 
-## 💡适合哪些人购买拼好连机场？
+## 💡当时的套餐定位
 
 拼好连机场比较适合以下几类用户：
 
@@ -345,7 +227,7 @@ head:
 拼好连机场之所以逐渐受到关注，主要有以下几个原因：
 
 - 入门价格低，仅需 9.9 元即可体验
-- 新用户可领取免费体验流量，购买前可先测试线路
+- 原评测曾记录试用流量，当前可用情况未核实
 - 支持 Shadowsocks 协议，兼容 Clash、Shadowrocket 等主流客户端
 - 提供香港、日本、新加坡、美国等热门节点
 - 支持 Netflix、YouTube 等流媒体平台
@@ -468,25 +350,7 @@ head:
 
 ## 💰拼好连机场值得买吗？
 
-很多用户真正关心的问题其实是：
-
-- 拼好连机场靠谱吗？
-- 拼好连机场能买吗？
-- 拼好连机场值得买吗？
-
-综合价格、节点数量、客户端兼容性、流媒体支持以及免费体验等多个方面来看，拼好连机场属于目前比较值得尝试的一类 **高性价比 Shadowsocks 机场**。
-
-当然，任何机场都会受到运营商、本地网络环境以及节点负载等因素影响，因此建议先领取免费体验流量，实际测试速度和稳定性后，再根据自己的使用需求选择合适的套餐。
-
-如果你的主要需求是：
-
-- 日常网页浏览
-- 海外流媒体观看
-- AI 工具访问
-- 轻度跨境办公
-- 新手入门体验
-
-那么拼好连机场是一款值得纳入对比名单的选择。
+目前不建议新购或续费。此前的测评无法说明今天还能否联系到售后，最新进展请看[拼好连疑似跑路预警](/scamvpn/pinhaolian-warning/)。
 
 ---
 
@@ -494,7 +358,7 @@ head:
 
 ### 拼好连机场安全吗？
 
-建议始终通过官方网站购买套餐，并使用官方提供的订阅链接，避免使用来源不明的公共订阅。
+TG 联系暂未得到回应，现阶段不建议向陌生账号提供订阅地址、验证码或付款资料。
 
 ### 拼好连机场支持哪些设备？
 
@@ -514,40 +378,21 @@ head:
 
 ---
 
-## 📢总结
+## 📢 评测状态更新
 
-拼好连机场整体定位非常明确：低门槛、性价比高、支持流媒体、适合新手和轻中度用户。如果你正在寻找一款能兼顾价格、流媒体解锁和基础稳定性的 Shadowsocks 机场，那么拼好连机场值得测试。
-
-### 推荐人群
-想找 便宜机场推荐 的用户
-第一次购买机场的新手
-需要 Netflix / YouTube 解锁的人
-想要备用节点的用户
-轻量办公和日常浏览用户
-### 不太适合的人群
-超高流量重度使用者
-对极限稳定性要求很高的专业用户
-只想要超大带宽和长期大流量方案的用户
-
-### 👉新用户首次订购可使用优惠码  **6uVJY4zh**
-
-### [👉新用户一天免费6GB体验领取](https://www.runwayhz.com/#/register?code=6uVJY4zh)
-
----
-
->评测数据基于实际测试结果，服务表现可能因网络环境而异。建议你根据自身需求进行实际测试验证。
+本文只留作历史记录。本站已暂停推荐拼好连，后续情况会更新在[拼好连疑似跑路预警](/scamvpn/pinhaolian-warning/)中。
 
 ---
 
 ## 延伸阅读
 
-- 👉 查看完整推荐榜单：[2026年翻墙机场推荐评测｜稳定便宜VPN机场排行榜（高性价比科学上网工具长期更新）](/vpn-recommend/)  
-- 👉 机场对比分析：[全网最全推荐！2026翻墙机场性能与价格对比榜,实测百家机场：哪家最稳？哪家最便宜？（持续更新）](/airport/jichangpk/)    
+- 👉 查看完整推荐榜单：[2027年翻墙机场推荐评测｜稳定便宜VPN机场排行榜（高性价比科学上网工具长期更新）](/vpn-recommend/)  
+- 👉 机场对比分析：[全网最全推荐！2027翻墙机场性能与价格对比榜,实测百家机场：哪家最稳？哪家最便宜？（持续更新）](/airport/jichangpk/)    
 - 👉 Clash教程：[2026最新版Clash 全平台使用教程（Windows / Mac / Android / iOS）｜新手入门+配置详解](/scamvpn/Clashquanpingtai/)  
 - 👉 Shadowrocket教程：[Shadowrocket （小火箭）2026年使用指南：iOS/macOS全平台配置教程(含非国区ID)](/article/Shadowrocket/)     
 - 👉 常见问题FAQ：[Shadowrocket 被封怎么办？2026最新解决方法（小火箭无法连接/节点超时/订阅失效））](/article/shadowrocketbeifeng/)  
 👉每天免费更新Apple ID：[2026年 最新最全免费共享美区 Apple ID |Shadowrocket/小火箭下载|每日更新](/article/freeAppleID/)  
-📢机场推荐汇总： 👉[2026年翻墙机场推荐评测 稳定便宜VPN机场排行榜（高性价比科学上网工具长期更新）](/vpn-recommend/)  
+📢机场推荐汇总： 👉[2027年翻墙机场推荐评测 稳定便宜VPN机场排行榜（高性价比科学上网工具长期更新）](/vpn-recommend/)  
 
 ---
 

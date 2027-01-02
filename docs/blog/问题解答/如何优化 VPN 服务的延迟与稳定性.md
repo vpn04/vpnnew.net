@@ -253,10 +253,6 @@ VPN 高峰期速度下降通常由节点网络拥塞或 ISP 限速造成。可�
 
 ---
 
-<LinkCard title="自用机场推荐：拼好连" href="https://www.runwayhz.com/#/register?code=6uVJY4zh" description="机场支持Shadowsocks协议、Netflix和YouTube流媒体解锁，是近年来出现的 高性价比Shadowsocks机场。" />
-
----
-
 ## 📢机场PK测评汇总
 
 👉 [全网最全推荐！2026翻墙机场性能与价格对比榜,实测百家机场：哪家最稳？哪家最便宜？（持续更新）](/airport/jichangpk/)

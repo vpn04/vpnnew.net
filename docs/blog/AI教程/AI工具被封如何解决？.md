@@ -201,7 +201,7 @@ AI平台会检测：
 
 ### ✅ Step 1：使用高质量VPN 
 
-<LinkCard title="自用机场推荐：拼好连" href="https://www.runwayhz.com/#/register?code=6uVJY4zh" description="机场支持Shadowsocks协议、Netflix和YouTube流媒体解锁，是近年来出现的高性价比Shadowsocks机场" />
+先检查登录页和服务状态，再测试一条短消息。若账号提示地区或权限限制，请按服务方要求处理。
 
 
 ---

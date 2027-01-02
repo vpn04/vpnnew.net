@@ -81,7 +81,7 @@ test('missing numeric data remains comparable, but cannot pass an unknown numeri
 })
 
 test('initial editorial view starts with the exact five requested airports', () => {
-  assert.deepEqual([...recommendedAirportIds], ['xxyun', 'wangjikuaiche', 'dengta-accelerator', 'flybit', 'runway'])
+  assert.deepEqual([...recommendedAirportIds], ['xxyun', 'wangjikuaiche', 'dengta-accelerator', 'flybit', 'shandianshu'])
   const result = getAirportFinderResults(allAirportPlans, filters({
     sort: 'recommended', recommendedOrder: recommendedAirportIds,
   }))
@@ -171,12 +171,12 @@ test('risk notices remain available without mislabeling recovered services as cu
 })
 
 test('removed airports stay absent from all finder orders and searches after regeneration', () => {
-  assert.deepEqual([...excludedAirportPaths], ['/article/naiyun/', '/article/OKANC/'])
+  assert.deepEqual([...excludedAirportPaths], ['/article/naiyun/', '/article/OKANC/', '/blog/runway/', '/article/xundajichang/'])
   assert(allAirportPlans.every(item => !excludedAirportPaths.includes(item.sourcePath)))
   for (const sort of ['recommended', 'price', 'data']) {
     const result = getAirportFinderResults(allAirportPlans, filters({ sort, recommendedOrder: recommendedAirportIds }))
     assert(result.displayPlans.every(item => !excludedAirportPaths.includes(item.sourcePath)))
-    for (const query of ['奈云', 'OKANC']) {
+    for (const query of ['奈云', 'OKANC', '拼好连', '迅达']) {
       assert.deepEqual(getMatchingAirportPlans(allAirportPlans, filters({ sort, query })), [])
     }
   }

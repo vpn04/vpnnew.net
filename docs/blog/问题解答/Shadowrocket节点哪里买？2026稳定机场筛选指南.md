@@ -171,7 +171,6 @@ Shadowrocket 支持多种连接方式，好的服务通常不会把自己锁死�
 
 | 机场名称 | 试用体验 | 入门套餐 | 流量包支持 | 综合评价 |
 |---------|----------|----------|------------|----------|
-| [拼好连](https://www.runwayhz.com/#/register?code=6uVJY4zh) | ✔️1天6G | 9.9元 / 100G | ✔️支持 | ⭐⭐⭐ |
 | [ccyz](https://ccyz.yswy.my/register?code=YByL9bFd) | ✔️1GB | 15元 / 150G | ✔️支持 | ⭐⭐⭐ |
 | [xxyun](https://www.xxyun.app/?code=rXypHVO4) | ❌ 无 | 9.99元 / 100G | ❌不支持 | ⭐⭐⭐⭐ |
 

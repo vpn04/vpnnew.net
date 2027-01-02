@@ -94,13 +94,12 @@ const blogPostMap = new Map(
   (blogPostData as BlogPostMeta[]).map(post => [normalizePath(post.path), post]),
 )
 
-// Follow the top 20 of the ranking table in /vpn-recommend/.
+// Based on /vpn-recommend/. Slot 19 uses a review in place of the risk notice.
 const curatedAirportPages = dedupeCuratedItems([
   { path: '/article/XXYUN/', title: 'XXYUN 机场' },
   { path: '/article/wangjikuaiche/', title: '网际快车机场' },
   { path: '/vpn/dengta-accelerator-review-2026/', title: '灯塔加速器机场' },
   { path: '/article/flybit/', title: 'flybit 机场' },
-  { path: '/blog/runway/', title: '拼好连机场' },
   { path: '/vpn/shandianshu-airport-review-2026/', title: '闪电鼠机场' },
   { path: '/vpn/dalaoyun-airport-review-2026/', title: '大佬云机场' },
   { path: '/vpn/baoyun-airport-review-2026/', title: '宝云机场' },
@@ -115,7 +114,8 @@ const curatedAirportPages = dedupeCuratedItems([
   { path: '/vpn/xinghua-cloud-review-2026/', title: '杏花云机场' },
   { path: '/article/uuone/', title: 'uuone 机场' },
   { path: '/vpn/wuyoulianjie-review-2026/', title: '无忧链接机场' },
-  { path: '/scamvpn/yinyunyujing/', title: '⚠️ 隐云机场风险通告' },
+  { path: '/vpn/yuzhouyun-review-2026/', title: '宇宙云机场' },
+  { path: '/article/dengtacloud/', title: '灯塔Cloud 机场' },
 ], 20)
 
 const airportPathSet = new Set(curatedAirportPages.map(item => item.path))

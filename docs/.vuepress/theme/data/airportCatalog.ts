@@ -25,7 +25,7 @@ export interface AirportPlan {
 export const catalogUpdated = '2026-11-09'
 
 // Explicit removals from the public finder; keep historical review and warning pages intact.
-export const excludedAirportPaths = ['/article/naiyun/', '/article/OKANC/'] as const
+export const excludedAirportPaths = ['/article/naiyun/', '/article/OKANC/', '/blog/runway/', '/article/xundajichang/'] as const
 const excludedSources = new Set<string>(excludedAirportPaths)
 
 export const recommendedAirportIds = [
@@ -33,7 +33,7 @@ export const recommendedAirportIds = [
   'wangjikuaiche',
   'dengta-accelerator',
   'flybit',
-  'runway',
+  'shandianshu',
 ] as const
 
 type AirportSource = Omit<AirportPlan, 'id' | 'name' | 'monthlyPrice' | 'monthlyDataGB'>
@@ -60,15 +60,6 @@ const sources = {
     sourceDateKind: 'published',
     deviceLimit: '待确认',
     note: '按详细套餐表整理；主文顶部11元50GB摘要不同，现价待核。',
-  },
-  runway: {
-    airportId: 'runway',
-    airportName: '拼好连机场',
-    sourcePath: '/blog/runway/',
-    sourceDate: '2026-06-30',
-    sourceDateKind: 'published',
-    deviceLimit: '原文标注不限客户端连接数',
-    note: '按详细套餐表整理；现价及共享规则待核。',
   },
   dengta: {
     airportId: 'dengta-accelerator',
@@ -196,18 +187,6 @@ export const airportPlans: AirportPlan[] = [
   {
     ...sources.flybit, id: 'flybit-monthly-400', name: '每月-400G',
     monthlyPrice: 36, monthlyDataGB: 400,
-  },
-  {
-    ...sources.runway, id: 'runway-trial', name: '天天尝鲜拼',
-    monthlyPrice: 9.9, monthlyDataGB: 100,
-  },
-  {
-    ...sources.runway, id: 'runway-popular', name: '万人好评拼',
-    monthlyPrice: 19.9, monthlyDataGB: 200,
-  },
-  {
-    ...sources.runway, id: 'runway-premium', name: '至尊金牌拼',
-    monthlyPrice: 50, monthlyDataGB: 600,
   },
   {
     ...sources.dengta, id: 'dengta-light', name: '轻量',
